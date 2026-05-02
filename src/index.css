@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --color-naija-green: #008751;
+  --color-naija-light: #E6F3ED;
+}
