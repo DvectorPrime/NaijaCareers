@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useLocation, useNavigate } from 'react-router-dom';
 import { analyzeCv } from '../services/cvAnalysisService';
 import { findJobs, generateCoverLetter, generateActionPlan } from '../services/geminiService';
-import { Briefcase, ArrowLeft, Star, ExternalLink, Activity, AlertTriangle, CheckCircle2, FileText, Copy, X, Check, BookOpen, Linkedin, Lightbulb, Rocket } from 'lucide-react';
+import { Briefcase, ArrowLeft, Star, ExternalLink, Activity, AlertTriangle, CheckCircle2, FileText, Copy, X, Check, BookOpen, Lightbulb, Rocket } from 'lucide-react';
 
 export default function Results() {
   const location = useLocation();
@@ -287,7 +287,7 @@ export default function Results() {
                     {/* LinkedIn Tip */}
                     <div className="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 flex flex-col h-full">
                       <div className="flex items-center gap-2 mb-4">
-                        <Linkedin className="text-blue-600" size={20} />
+                        <span className="text-blue-600 text-xl font-bold px-1">in</span>
                         <h3 className="font-bold text-gray-800">LinkedIn Optimization</h3>
                       </div>
                       <p className="text-sm text-gray-700 leading-relaxed flex-grow">
