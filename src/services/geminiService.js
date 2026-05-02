@@ -11,9 +11,9 @@ const genAI = new GoogleGenerativeAI(import.meta.env.VITE_GEMINI_API_KEY);
  */
 export const findJobs = async (studentProfile) => {
   try {
-    // Initialize the Gemini 1.5 Flash model (more stable free-tier limits)
+    // Initialize the Gemini 2.5 Flash model
     const model = genAI.getGenerativeModel({ 
-      model: "gemini-1.5-flash"
+      model: "gemini-2.5-flash"
     });
 
     const prompt = `You are an expert career advisor for Nigerian university students.
@@ -68,7 +68,7 @@ Search recent listings to ensure they are currently open. Output strictly a JSON
  */
 export const generateCoverLetter = async (studentProfile, job) => {
   try {
-    const model = genAI.getGenerativeModel({ model: "gemini-1.5-flash" });
+    const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
 
     const prompt = `You are an expert career coach helping a Nigerian university student write a highly professional cover letter.
 Write a tailored cover letter for this student applying to this specific job.
@@ -114,7 +114,7 @@ Instructions:
 export const generateActionPlan = async (studentProfile, jobs) => {
   try {
     const model = genAI.getGenerativeModel({ 
-      model: "gemini-1.5-flash"
+      model: "gemini-2.5-flash"
     });
 
     const jobContext = jobs.map(j => j.title).join(", ");
